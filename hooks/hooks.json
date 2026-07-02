@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_DIR}/scripts/cc-float-notify.py\"",
+            "description": "弹出悬浮窗确认权限"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_DIR}/scripts/cc-float-notify.py\" --mode notify",
+            "description": "任务完成通知"
+          }
+        ]
+      }
+    ]
+  }
+}

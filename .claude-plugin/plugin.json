@@ -1,0 +1,28 @@
+{
+  "name": "cc-float-notify",
+  "description": "CC 悬浮窗通知插件 — 当 Claude Code 需要权限确认或完成任务时，在桌面右下角弹出置顶悬浮窗，用大白话中文展示操作内容，支持一键允许/拒绝/跳转。",
+  "description_en": "Floating desktop notification window for Claude Code — shows always-on-top permission prompts and task-complete alerts, with one-click allow/deny/jump buttons.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Milletsoo",
+    "url": "https://github.com/Milletsoo"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Milletsoo/cc-float-notify",
+  "keywords": [
+    "claude-code",
+    "notification",
+    "floating-window",
+    "permission",
+    "desktop-notification",
+    "windows",
+    "chinese"
+  ],
+  "requirements": {
+    "os": ["windows"],
+    "python": ">=3.10",
+    "python_modules": ["tkinter"]
+  },
+  "hooks": ["PermissionRequest", "Stop"],
+  "tags": ["notification", "utility", "windows", "chinese"]
+}
